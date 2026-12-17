@@ -85,7 +85,7 @@ SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 ## 🐞 Bugs to fix
 
-- [x] (2024-11-30) Fix issues with parsing markdown vs. twtxt syntax (replaceed slimdown with Parsedown, supporting lists, block quotes, code/blocks, links, images)
+- [x] (2024-11-30) Fix issues with parsing markdown vs. twtxt syntax (replaced slimdown with Parsedown, supporting lists, block quotes, code/blocks, links, images)
 - [x] (2024-12-26) Extend session duration for 30 days
 - [ ] (2024-12-26) Read the config.ini in a centralized place and add validations useful when installing or upgrading `timeline`.
 
